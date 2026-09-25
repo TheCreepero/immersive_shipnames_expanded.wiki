@@ -1,6 +1,6 @@
-# Immersive Shipnames Expanded — Wiki
+# Immersive Ship Names Expanded — Wiki
 
-**Immersive Shipnames Expanded (ISNE)** is a Hearts of Iron IV mod providing historically plausible, linguistically accurate naval ship namelists for historical and alternate-history campaigns.
+**Immersive Ship Names Expanded (ISNE)** is a Hearts of Iron IV mod providing historically plausible, linguistically accurate naval ship namelists for historical and alternate-history campaigns.
 
 - **GitHub Repository:** [TheCreepero/immersive_shipnames_expanded](https://github.com/TheCreepero/immersive_shipnames_expanded)
 
@@ -11,6 +11,7 @@
 | Nation | Tag | Groups | Source File(s) |
 |:---|:---|:---|:---|
 | [Austria](Austria) | `AUS` | 17 | `ISNE_AUS_ship_names.txt` |
+| [Brazil](Brazil) | `BRA` | 14 | `ISNE_BRA_ship_names.txt` |
 | [Finland](Finland) | `FIN` | 19 | `ISNE_FIN_ship_names.txt` |
 
 ---
