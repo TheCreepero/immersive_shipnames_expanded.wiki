@@ -19,7 +19,7 @@
 | [Finland](Finland) | `FIN` | 20 | `FIN_ship_names.txt` |
 | [Iran](Iran) | `PER` | 14 | `PER_ship_names.txt` |
 | [Italy](Italy) | `ITA` | 30 | `ITA_ship_names.txt` |
-| [Mexico](Mexico) | `MEX` | 19 | `MEX_ship_names.txt` |
+| [Mexico](Mexico) | `MEX` | 20 | `MEX_ship_names.txt` |
 | [Norway](Norway) | `NOR` | 19 | `NOR_ship_names.txt` |
 | [Philippines](Philippines) | `PHI` | 18 | `PHI_ship_names.txt` |
 | [Portugal](Portugal) | `POR` | 14 | `POR_ship_names.txt` |
