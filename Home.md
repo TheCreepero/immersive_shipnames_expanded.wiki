@@ -13,6 +13,7 @@
 | [Argentina](Argentina) | `ARG` | 13 | `ARG_ship_names.txt` |
 | [Austria](Austria) | `AUS` | 18 | `AUS_ship_names.txt` |
 | [Brazil](Brazil) | `BRA` | 14 | `BRA_ship_names.txt` |
+| [Canada](Canada) | `CAN` | 31 | `CAN_ship_names.txt` |
 | [Chile](Chile) | `CHL` | 14 | `CHL_ship_names.txt` |
 | [Cuba](Cuba) | `CUB` | 14 | `CUB_ship_names.txt` |
 | [Denmark](Denmark) | `DEN` | 15 | `DEN_ship_names.txt` |

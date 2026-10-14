@@ -6,6 +6,7 @@
 - [Argentina](Argentina)
 - [Austria](Austria)
 - [Brazil](Brazil)
+- [Canada](Canada)
 - [Chile](Chile)
 - [Cuba](Cuba)
 - [Denmark](Denmark)
