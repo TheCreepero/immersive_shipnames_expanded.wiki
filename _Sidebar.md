@@ -18,6 +18,7 @@
 - [Peru](Peru)
 - [Philippines](Philippines)
 - [Portugal](Portugal)
+- [Romania](Romania)
 - [Sweden](Sweden)
 - [Turkey](Turkey)
 - [United States](United-States)
